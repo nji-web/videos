@@ -1,0 +1,1 @@
+This are videos that i practice when i was begining my journey as a software engineer. using html,css and javascript. But it seems very heavy but you can "view raw" .it has small project that i did and it can be helpful
